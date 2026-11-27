@@ -1,0 +1,1226 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-11-27T11:26:28.9190177Z",
+  "purpose": "Academic demonstration only; not operational",
+  "provisional": true,
+  "river_identities_verified": false,
+  "period_start": "2016-01-01",
+  "period_end": "2025-12-31",
+  "percentile_method": "Hyndman-Fan type 7: sorted zero-indexed x, h=(n-1)*p, interpolate linearly between floor(h) and ceil(h)",
+  "winter_definition_status": "Flood Plan Rule 8 as supplied",
+  "winter_definition": "October 1 to March 31, winters 2016-17 to 2024-25; an event is a consecutive run of daily discharge at or above ten-year P99, counted separately within each winter; runs may be clipped at seasonal boundaries. First four winters compared with last four; middle winter excluded from trend.",
+  "towns": [
+    {
+      "total_high_flow_events": 11,
+      "first_four_winter_events": 2,
+      "last_four_winter_events": 6,
+      "trend_comparison": "increased",
+      "historical_mean_m3s": 33.142017519846725,
+      "historical_median_m3s": 25.3,
+      "historical_min_m3s": 5.46,
+      "historical_max_m3s": 291.42,
+      "town": "Clonmel",
+      "required_river": "Suir",
+      "provisional": true,
+      "river_identity_verified": false,
+      "operational_use_approved": false,
+      "candidate": "anchor",
+      "requested_coordinates": {
+        "latitude": 52.35153,
+        "longitude": -7.6946
+      },
+      "returned_grid_coordinates": {
+        "latitude": 52.375,
+        "longitude": -7.674988
+      },
+      "historical_period": {
+        "start": "2016-01-01",
+        "end": "2025-12-31",
+        "daily_records": 3653,
+        "missing_values": 0,
+        "duplicate_dates": 0
+      },
+      "discharge_unit": "m³/s",
+      "p95_m3s": 77.7,
+      "p99_m3s": 127.65720000000002,
+      "winter_seasons": [
+        {
+          "winter_start_year": 2016,
+          "winter_end_year": 2017,
+          "start_date": "2016-10-01",
+          "end_date": "2017-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 89.36,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2017,
+          "winter_end_year": 2018,
+          "start_date": "2017-10-01",
+          "end_date": "2018-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 123.17,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2018,
+          "winter_end_year": 2019,
+          "start_date": "2018-10-01",
+          "end_date": "2019-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 82.56,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2019,
+          "winter_end_year": 2020,
+          "start_date": "2019-10-01",
+          "end_date": "2020-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 4,
+          "consecutive_exceedance_runs": 2,
+          "winter_peak_m3s": 157.12,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2020,
+          "winter_end_year": 2021,
+          "start_date": "2020-10-01",
+          "end_date": "2021-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 6,
+          "consecutive_exceedance_runs": 3,
+          "winter_peak_m3s": 198.53,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2021,
+          "winter_end_year": 2022,
+          "start_date": "2021-10-01",
+          "end_date": "2022-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 2,
+          "winter_peak_m3s": 131.74,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2022,
+          "winter_end_year": 2023,
+          "start_date": "2022-10-01",
+          "end_date": "2023-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 3,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 201.77,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2023,
+          "winter_end_year": 2024,
+          "start_date": "2023-10-01",
+          "end_date": "2024-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 3,
+          "consecutive_exceedance_runs": 2,
+          "winter_peak_m3s": 151.05,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2024,
+          "winter_end_year": 2025,
+          "start_date": "2024-10-01",
+          "end_date": "2025-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 291.42,
+          "boundary_clipping_possible": false
+        }
+      ],
+      "source": {
+        "provider": "Open-Meteo Flood API",
+        "model": "documented default GloFAS v4 seamless, not explicitly pinned or attested",
+        "cell_selection": "nearest",
+        "timezone": "GMT",
+        "request_url": "https://flood-api.open-meteo.com/v1/flood?latitude=52.35153&longitude=-7.69460&daily=river_discharge&timezone=GMT&cell_selection=nearest&start_date=2016-01-01&end_date=2025-12-31",
+        "retrieved_utc": "2026-11-26T20:00:56.5127277Z",
+        "raw_response_path": "data/raw/20261126T200053227Z/clonmel_history.json",
+        "sha256": "59ECE20F35F991E7E47BFE5ABE4D566369B8D37685E6AB60D66F3740A2FF134C"
+      },
+      "limitations": [
+        "Academic demonstration only; not for operational flood response.",
+        "River identity and API grid correspondence are unverified.",
+        "Percentiles are provisional model-based statistics, not validated flood thresholds.",
+        "High-flow events do not establish flood damage, defences or an economic case."
+      ]
+    },
+    {
+      "total_high_flow_events": 10,
+      "first_four_winter_events": 1,
+      "last_four_winter_events": 6,
+      "trend_comparison": "increased",
+      "historical_mean_m3s": 32.40331782096904,
+      "historical_median_m3s": 24.41,
+      "historical_min_m3s": 5.58,
+      "historical_max_m3s": 315.96,
+      "town": "Fermoy",
+      "required_river": "Blackwater",
+      "provisional": true,
+      "river_identity_verified": false,
+      "operational_use_approved": false,
+      "candidate": "east",
+      "requested_coordinates": {
+        "latitude": 52.13857,
+        "longitude": -8.22663
+      },
+      "returned_grid_coordinates": {
+        "latitude": 52.125,
+        "longitude": -8.224991
+      },
+      "historical_period": {
+        "start": "2016-01-01",
+        "end": "2025-12-31",
+        "daily_records": 3653,
+        "missing_values": 0,
+        "duplicate_dates": 0
+      },
+      "discharge_unit": "m³/s",
+      "p95_m3s": 77.23199999999993,
+      "p99_m3s": 127.82,
+      "winter_seasons": [
+        {
+          "winter_start_year": 2016,
+          "winter_end_year": 2017,
+          "start_date": "2016-10-01",
+          "end_date": "2017-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 116.22,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2017,
+          "winter_end_year": 2018,
+          "start_date": "2017-10-01",
+          "end_date": "2018-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 96.95,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2018,
+          "winter_end_year": 2019,
+          "start_date": "2018-10-01",
+          "end_date": "2019-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 85.9,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2019,
+          "winter_end_year": 2020,
+          "start_date": "2019-10-01",
+          "end_date": "2020-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 153.88,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2020,
+          "winter_end_year": 2021,
+          "start_date": "2020-10-01",
+          "end_date": "2021-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 9,
+          "consecutive_exceedance_runs": 3,
+          "winter_peak_m3s": 223.39,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2021,
+          "winter_end_year": 2022,
+          "start_date": "2021-10-01",
+          "end_date": "2022-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 121.18,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2022,
+          "winter_end_year": 2023,
+          "start_date": "2022-10-01",
+          "end_date": "2023-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 167.27,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2023,
+          "winter_end_year": 2024,
+          "start_date": "2023-10-01",
+          "end_date": "2024-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 5,
+          "consecutive_exceedance_runs": 2,
+          "winter_peak_m3s": 238.88,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2024,
+          "winter_end_year": 2025,
+          "start_date": "2024-10-01",
+          "end_date": "2025-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 6,
+          "consecutive_exceedance_runs": 3,
+          "winter_peak_m3s": 315.96,
+          "boundary_clipping_possible": false
+        }
+      ],
+      "source": {
+        "provider": "Open-Meteo Flood API",
+        "model": "documented default GloFAS v4 seamless, not explicitly pinned or attested",
+        "cell_selection": "nearest",
+        "timezone": "GMT",
+        "request_url": "https://flood-api.open-meteo.com/v1/flood?latitude=52.13857&longitude=-8.22663&daily=river_discharge&timezone=GMT&cell_selection=nearest&start_date=2016-01-01&end_date=2025-12-31",
+        "retrieved_utc": "2026-11-27T11:26:11.0125497Z",
+        "raw_response_path": "data/historical-preparation/20261127T112607933Z/fermoy_history.json",
+        "sha256": "73B32577802F9FD2AE28451CDB7A77D88EB0DACC68024486798CD096ED47C04D"
+      },
+      "limitations": [
+        "Academic demonstration only; not for operational flood response.",
+        "River identity and API grid correspondence are unverified.",
+        "Percentiles are provisional model-based statistics, not validated flood thresholds.",
+        "High-flow events do not establish flood damage, defences or an economic case."
+      ]
+    },
+    {
+      "total_high_flow_events": 13,
+      "first_four_winter_events": 2,
+      "last_four_winter_events": 8,
+      "trend_comparison": "increased",
+      "historical_mean_m3s": 18.48395565288807,
+      "historical_median_m3s": 13.96,
+      "historical_min_m3s": 3.26,
+      "historical_max_m3s": 207.45,
+      "town": "Mallow",
+      "required_river": "Blackwater",
+      "provisional": true,
+      "river_identity_verified": false,
+      "operational_use_approved": false,
+      "candidate": "anchor",
+      "requested_coordinates": {
+        "latitude": 52.13222,
+        "longitude": -8.64104
+      },
+      "returned_grid_coordinates": {
+        "latitude": 52.125,
+        "longitude": -8.624985
+      },
+      "historical_period": {
+        "start": "2016-01-01",
+        "end": "2025-12-31",
+        "daily_records": 3653,
+        "missing_values": 0,
+        "duplicate_dates": 0
+      },
+      "discharge_unit": "m³/s",
+      "p95_m3s": 44.6,
+      "p99_m3s": 71.33000000000003,
+      "winter_seasons": [
+        {
+          "winter_start_year": 2016,
+          "winter_end_year": 2017,
+          "start_date": "2016-10-01",
+          "end_date": "2017-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 1,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 74.34,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2017,
+          "winter_end_year": 2018,
+          "start_date": "2017-10-01",
+          "end_date": "2018-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 66.76,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2018,
+          "winter_end_year": 2019,
+          "start_date": "2018-10-01",
+          "end_date": "2019-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 49.47,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2019,
+          "winter_end_year": 2020,
+          "start_date": "2019-10-01",
+          "end_date": "2020-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 101.57,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2020,
+          "winter_end_year": 2021,
+          "start_date": "2020-10-01",
+          "end_date": "2021-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 6,
+          "consecutive_exceedance_runs": 3,
+          "winter_peak_m3s": 133.9,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2021,
+          "winter_end_year": 2022,
+          "start_date": "2021-10-01",
+          "end_date": "2022-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 1,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 75.38,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2022,
+          "winter_end_year": 2023,
+          "start_date": "2022-10-01",
+          "end_date": "2023-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 93.84,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2023,
+          "winter_end_year": 2024,
+          "start_date": "2023-10-01",
+          "end_date": "2024-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 5,
+          "consecutive_exceedance_runs": 3,
+          "winter_peak_m3s": 139.93,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2024,
+          "winter_end_year": 2025,
+          "start_date": "2024-10-01",
+          "end_date": "2025-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 6,
+          "consecutive_exceedance_runs": 3,
+          "winter_peak_m3s": 207.45,
+          "boundary_clipping_possible": false
+        }
+      ],
+      "source": {
+        "provider": "Open-Meteo Flood API",
+        "model": "documented default GloFAS v4 seamless, not explicitly pinned or attested",
+        "cell_selection": "nearest",
+        "timezone": "GMT",
+        "request_url": "https://flood-api.open-meteo.com/v1/flood?latitude=52.13222&longitude=-8.64104&daily=river_discharge&timezone=GMT&cell_selection=nearest&start_date=2016-01-01&end_date=2025-12-31",
+        "retrieved_utc": "2026-11-26T20:01:05.8492860Z",
+        "raw_response_path": "data/raw/20261126T200053227Z/mallow_history.json",
+        "sha256": "4DF6CA45F3EE3AA44A4C4530F9BF4D537916C365169360F29AE6A5514057ACB2"
+      },
+      "limitations": [
+        "Academic demonstration only; not for operational flood response.",
+        "River identity and API grid correspondence are unverified.",
+        "Percentiles are provisional model-based statistics, not validated flood thresholds.",
+        "High-flow events do not establish flood damage, defences or an economic case."
+      ]
+    },
+    {
+      "total_high_flow_events": 11,
+      "first_four_winter_events": 1,
+      "last_four_winter_events": 8,
+      "trend_comparison": "increased",
+      "historical_mean_m3s": 8.678896797153019,
+      "historical_median_m3s": 5.84,
+      "historical_min_m3s": 0.94,
+      "historical_max_m3s": 104.44,
+      "town": "Bandon",
+      "required_river": "Bandon",
+      "provisional": true,
+      "river_identity_verified": false,
+      "operational_use_approved": false,
+      "candidate": "east",
+      "requested_coordinates": {
+        "latitude": 51.7469,
+        "longitude": -8.692499999999999
+      },
+      "returned_grid_coordinates": {
+        "latitude": 51.725006,
+        "longitude": -8.674988
+      },
+      "historical_period": {
+        "start": "2016-01-01",
+        "end": "2025-12-31",
+        "daily_records": 3653,
+        "missing_values": 0,
+        "duplicate_dates": 0
+      },
+      "discharge_unit": "m³/s",
+      "p95_m3s": 23.913999999999977,
+      "p99_m3s": 41.45720000000001,
+      "winter_seasons": [
+        {
+          "winter_start_year": 2016,
+          "winter_end_year": 2017,
+          "start_date": "2016-10-01",
+          "end_date": "2017-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 18.54,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2017,
+          "winter_end_year": 2018,
+          "start_date": "2017-10-01",
+          "end_date": "2018-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 37.9,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2018,
+          "winter_end_year": 2019,
+          "start_date": "2018-10-01",
+          "end_date": "2019-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 27.58,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2019,
+          "winter_end_year": 2020,
+          "start_date": "2019-10-01",
+          "end_date": "2020-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 1,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 42.15,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2020,
+          "winter_end_year": 2021,
+          "start_date": "2020-10-01",
+          "end_date": "2021-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 5,
+          "consecutive_exceedance_runs": 2,
+          "winter_peak_m3s": 76.27,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2021,
+          "winter_end_year": 2022,
+          "start_date": "2021-10-01",
+          "end_date": "2022-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 28.99,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2022,
+          "winter_end_year": 2023,
+          "start_date": "2022-10-01",
+          "end_date": "2023-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 32.65,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2023,
+          "winter_end_year": 2024,
+          "start_date": "2023-10-01",
+          "end_date": "2024-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 5,
+          "consecutive_exceedance_runs": 3,
+          "winter_peak_m3s": 104.44,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2024,
+          "winter_end_year": 2025,
+          "start_date": "2024-10-01",
+          "end_date": "2025-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 9,
+          "consecutive_exceedance_runs": 5,
+          "winter_peak_m3s": 59.26,
+          "boundary_clipping_possible": false
+        }
+      ],
+      "source": {
+        "provider": "Open-Meteo Flood API",
+        "model": "documented default GloFAS v4 seamless, not explicitly pinned or attested",
+        "cell_selection": "nearest",
+        "timezone": "GMT",
+        "request_url": "https://flood-api.open-meteo.com/v1/flood?latitude=51.74690&longitude=-8.69250&daily=river_discharge&timezone=GMT&cell_selection=nearest&start_date=2016-01-01&end_date=2025-12-31",
+        "retrieved_utc": "2026-11-27T11:26:15.8205162Z",
+        "raw_response_path": "data/historical-preparation/20261127T112607933Z/bandon_history.json",
+        "sha256": "42CCFC11B63B822D7787882A5639274F9E61DE44FDB0E7F514727EAA10E7D65D"
+      },
+      "limitations": [
+        "Academic demonstration only; not for operational flood response.",
+        "River identity and API grid correspondence are unverified.",
+        "Percentiles are provisional model-based statistics, not validated flood thresholds.",
+        "High-flow events do not establish flood damage, defences or an economic case."
+      ]
+    },
+    {
+      "total_high_flow_events": 7,
+      "first_four_winter_events": 2,
+      "last_four_winter_events": 4,
+      "trend_comparison": "increased",
+      "historical_mean_m3s": 13.474563372570504,
+      "historical_median_m3s": 10.67,
+      "historical_min_m3s": 2,
+      "historical_max_m3s": 124.03,
+      "town": "Enniscorthy",
+      "required_river": "Slaney",
+      "provisional": true,
+      "river_identity_verified": false,
+      "operational_use_approved": false,
+      "candidate": "anchor",
+      "requested_coordinates": {
+        "latitude": 52.5008,
+        "longitude": -6.5578
+      },
+      "returned_grid_coordinates": {
+        "latitude": 52.525,
+        "longitude": -6.574997
+      },
+      "historical_period": {
+        "start": "2016-01-01",
+        "end": "2025-12-31",
+        "daily_records": 3653,
+        "missing_values": 0,
+        "duplicate_dates": 0
+      },
+      "discharge_unit": "m³/s",
+      "p95_m3s": 29.857999999999972,
+      "p99_m3s": 52.3924,
+      "winter_seasons": [
+        {
+          "winter_start_year": 2016,
+          "winter_end_year": 2017,
+          "start_date": "2016-10-01",
+          "end_date": "2017-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 43.06,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2017,
+          "winter_end_year": 2018,
+          "start_date": "2017-10-01",
+          "end_date": "2018-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 61.23,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2018,
+          "winter_end_year": 2019,
+          "start_date": "2018-10-01",
+          "end_date": "2019-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 49.23,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2019,
+          "winter_end_year": 2020,
+          "start_date": "2019-10-01",
+          "end_date": "2020-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 63.27,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2020,
+          "winter_end_year": 2021,
+          "start_date": "2020-10-01",
+          "end_date": "2021-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 8,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 112.5,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2021,
+          "winter_end_year": 2022,
+          "start_date": "2021-10-01",
+          "end_date": "2022-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 49.58,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2022,
+          "winter_end_year": 2023,
+          "start_date": "2022-10-01",
+          "end_date": "2023-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 43.98,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2023,
+          "winter_end_year": 2024,
+          "start_date": "2023-10-01",
+          "end_date": "2024-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 4,
+          "consecutive_exceedance_runs": 2,
+          "winter_peak_m3s": 67.08,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2024,
+          "winter_end_year": 2025,
+          "start_date": "2024-10-01",
+          "end_date": "2025-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 4,
+          "consecutive_exceedance_runs": 2,
+          "winter_peak_m3s": 119.23,
+          "boundary_clipping_possible": false
+        }
+      ],
+      "source": {
+        "provider": "Open-Meteo Flood API",
+        "model": "documented default GloFAS v4 seamless, not explicitly pinned or attested",
+        "cell_selection": "nearest",
+        "timezone": "GMT",
+        "request_url": "https://flood-api.open-meteo.com/v1/flood?latitude=52.5008&longitude=-6.5578&daily=river_discharge&timezone=GMT&cell_selection=nearest&start_date=2016-01-01&end_date=2025-12-31",
+        "retrieved_utc": "2026-11-26T20:01:15.0647637Z",
+        "raw_response_path": "data/raw/20261126T200053227Z/enniscorthy_history.json",
+        "sha256": "1507944684E62EBFBE712B87ED52BF35B16413411751D44130540A9F61107C43"
+      },
+      "limitations": [
+        "Academic demonstration only; not for operational flood response.",
+        "River identity and API grid correspondence are unverified.",
+        "Percentiles are provisional model-based statistics, not validated flood thresholds.",
+        "High-flow events do not establish flood damage, defences or an economic case."
+      ]
+    },
+    {
+      "total_high_flow_events": 17,
+      "first_four_winter_events": 7,
+      "last_four_winter_events": 9,
+      "trend_comparison": "increased",
+      "historical_mean_m3s": 13.06590747330961,
+      "historical_median_m3s": 10.04,
+      "historical_min_m3s": 2.27,
+      "historical_max_m3s": 65.22,
+      "town": "Ennis",
+      "required_river": "Fergus",
+      "provisional": true,
+      "river_identity_verified": false,
+      "operational_use_approved": false,
+      "candidate": "west",
+      "requested_coordinates": {
+        "latitude": 52.8436,
+        "longitude": -9.030700000000001
+      },
+      "returned_grid_coordinates": {
+        "latitude": 52.825005,
+        "longitude": -9.024994
+      },
+      "historical_period": {
+        "start": "2016-01-01",
+        "end": "2025-12-31",
+        "daily_records": 3653,
+        "missing_values": 0,
+        "duplicate_dates": 0
+      },
+      "discharge_unit": "m³/s",
+      "p95_m3s": 31.09199999999997,
+      "p99_m3s": 45.393600000000006,
+      "winter_seasons": [
+        {
+          "winter_start_year": 2016,
+          "winter_end_year": 2017,
+          "start_date": "2016-10-01",
+          "end_date": "2017-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 47.75,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2017,
+          "winter_end_year": 2018,
+          "start_date": "2017-10-01",
+          "end_date": "2018-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 44.08,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2018,
+          "winter_end_year": 2019,
+          "start_date": "2018-10-01",
+          "end_date": "2019-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 1,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 48.55,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2019,
+          "winter_end_year": 2020,
+          "start_date": "2019-10-01",
+          "end_date": "2020-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 15,
+          "consecutive_exceedance_runs": 5,
+          "winter_peak_m3s": 61.81,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2020,
+          "winter_end_year": 2021,
+          "start_date": "2020-10-01",
+          "end_date": "2021-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 1,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 47.75,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2021,
+          "winter_end_year": 2022,
+          "start_date": "2021-10-01",
+          "end_date": "2022-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 32.27,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2022,
+          "winter_end_year": 2023,
+          "start_date": "2022-10-01",
+          "end_date": "2023-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 6,
+          "consecutive_exceedance_runs": 3,
+          "winter_peak_m3s": 57.75,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2023,
+          "winter_end_year": 2024,
+          "start_date": "2023-10-01",
+          "end_date": "2024-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 7,
+          "consecutive_exceedance_runs": 5,
+          "winter_peak_m3s": 57.08,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2024,
+          "winter_end_year": 2025,
+          "start_date": "2024-10-01",
+          "end_date": "2025-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 65.22,
+          "boundary_clipping_possible": false
+        }
+      ],
+      "source": {
+        "provider": "Open-Meteo Flood API",
+        "model": "documented default GloFAS v4 seamless, not explicitly pinned or attested",
+        "cell_selection": "nearest",
+        "timezone": "GMT",
+        "request_url": "https://flood-api.open-meteo.com/v1/flood?latitude=52.84360&longitude=-9.03070&daily=river_discharge&timezone=GMT&cell_selection=nearest&start_date=2016-01-01&end_date=2025-12-31",
+        "retrieved_utc": "2026-11-27T11:26:20.5402118Z",
+        "raw_response_path": "data/historical-preparation/20261127T112607933Z/ennis_history.json",
+        "sha256": "D24D5CC49E9D4C6CA2E6DFFDDACE8349C000DE8E1CA9E6A128F73C36298559FD"
+      },
+      "limitations": [
+        "Academic demonstration only; not for operational flood response.",
+        "River identity and API grid correspondence are unverified.",
+        "Percentiles are provisional model-based statistics, not validated flood thresholds.",
+        "High-flow events do not establish flood damage, defences or an economic case."
+      ]
+    },
+    {
+      "total_high_flow_events": 1,
+      "first_four_winter_events": 1,
+      "last_four_winter_events": 0,
+      "trend_comparison": "decreased",
+      "historical_mean_m3s": 76.15139337530773,
+      "historical_median_m3s": 67.08,
+      "historical_min_m3s": 23.6,
+      "historical_max_m3s": 254.27,
+      "town": "Athlone",
+      "required_river": "Shannon",
+      "provisional": true,
+      "river_identity_verified": false,
+      "operational_use_approved": false,
+      "candidate": "west",
+      "requested_coordinates": {
+        "latitude": 53.42153,
+        "longitude": -7.99076
+      },
+      "returned_grid_coordinates": {
+        "latitude": 53.425003,
+        "longitude": -7.974991
+      },
+      "historical_period": {
+        "start": "2016-01-01",
+        "end": "2025-12-31",
+        "daily_records": 3653,
+        "missing_values": 0,
+        "duplicate_dates": 0
+      },
+      "discharge_unit": "m³/s",
+      "p95_m3s": 142.3519999999999,
+      "p99_m3s": 186.7064,
+      "winter_seasons": [
+        {
+          "winter_start_year": 2016,
+          "winter_end_year": 2017,
+          "start_date": "2016-10-01",
+          "end_date": "2017-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 100.16,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2017,
+          "winter_end_year": 2018,
+          "start_date": "2017-10-01",
+          "end_date": "2018-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 129.62,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2018,
+          "winter_end_year": 2019,
+          "start_date": "2018-10-01",
+          "end_date": "2019-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 105.66,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2019,
+          "winter_end_year": 2020,
+          "start_date": "2019-10-01",
+          "end_date": "2020-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 3,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 188.23,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2020,
+          "winter_end_year": 2021,
+          "start_date": "2020-10-01",
+          "end_date": "2021-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 186.5,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2021,
+          "winter_end_year": 2022,
+          "start_date": "2021-10-01",
+          "end_date": "2022-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 102.75,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2022,
+          "winter_end_year": 2023,
+          "start_date": "2022-10-01",
+          "end_date": "2023-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 140.25,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2023,
+          "winter_end_year": 2024,
+          "start_date": "2023-10-01",
+          "end_date": "2024-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 146.57,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2024,
+          "winter_end_year": 2025,
+          "start_date": "2024-10-01",
+          "end_date": "2025-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 84.9,
+          "boundary_clipping_possible": false
+        }
+      ],
+      "source": {
+        "provider": "Open-Meteo Flood API",
+        "model": "documented default GloFAS v4 seamless, not explicitly pinned or attested",
+        "cell_selection": "nearest",
+        "timezone": "GMT",
+        "request_url": "https://flood-api.open-meteo.com/v1/flood?latitude=53.42153&longitude=-7.99076&daily=river_discharge&timezone=GMT&cell_selection=nearest&start_date=2016-01-01&end_date=2025-12-31",
+        "retrieved_utc": "2026-11-27T11:26:24.6215787Z",
+        "raw_response_path": "data/historical-preparation/20261127T112607933Z/athlone_history.json",
+        "sha256": "14105A9C135E4F9BF5C6D86FE96E1EBBCF1CB6DFB80A064BFAB4458E33EA3590"
+      },
+      "limitations": [
+        "Academic demonstration only; not for operational flood response.",
+        "River identity and API grid correspondence are unverified.",
+        "Percentiles are provisional model-based statistics, not validated flood thresholds.",
+        "High-flow events do not establish flood damage, defences or an economic case."
+      ]
+    },
+    {
+      "total_high_flow_events": 12,
+      "first_four_winter_events": 4,
+      "last_four_winter_events": 3,
+      "trend_comparison": "decreased",
+      "historical_mean_m3s": 27.371067615658436,
+      "historical_median_m3s": 21.86,
+      "historical_min_m3s": 4.18,
+      "historical_max_m3s": 133.59,
+      "town": "Carrick-on-Shannon",
+      "required_river": "Shannon",
+      "provisional": true,
+      "river_identity_verified": false,
+      "operational_use_approved": false,
+      "candidate": "anchor",
+      "requested_coordinates": {
+        "latitude": 53.9432,
+        "longitude": -8.0958
+      },
+      "returned_grid_coordinates": {
+        "latitude": 53.925003,
+        "longitude": -8.074997
+      },
+      "historical_period": {
+        "start": "2016-01-01",
+        "end": "2025-12-31",
+        "daily_records": 3653,
+        "missing_values": 0,
+        "duplicate_dates": 0
+      },
+      "discharge_unit": "m³/s",
+      "p95_m3s": 62.24,
+      "p99_m3s": 88.8408,
+      "winter_seasons": [
+        {
+          "winter_start_year": 2016,
+          "winter_end_year": 2017,
+          "start_date": "2016-10-01",
+          "end_date": "2017-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 79.54,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2017,
+          "winter_end_year": 2018,
+          "start_date": "2017-10-01",
+          "end_date": "2018-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 102.75,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2018,
+          "winter_end_year": 2019,
+          "start_date": "2018-10-01",
+          "end_date": "2019-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 3,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 109.15,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2019,
+          "winter_end_year": 2020,
+          "start_date": "2019-10-01",
+          "end_date": "2020-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 9,
+          "consecutive_exceedance_runs": 2,
+          "winter_peak_m3s": 133.59,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2020,
+          "winter_end_year": 2021,
+          "start_date": "2020-10-01",
+          "end_date": "2021-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 11,
+          "consecutive_exceedance_runs": 5,
+          "winter_peak_m3s": 111.98,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2021,
+          "winter_end_year": 2022,
+          "start_date": "2021-10-01",
+          "end_date": "2022-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 1,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 96.5,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2022,
+          "winter_end_year": 2023,
+          "start_date": "2022-10-01",
+          "end_date": "2023-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 91.47,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2023,
+          "winter_end_year": 2024,
+          "start_date": "2023-10-01",
+          "end_date": "2024-03-31",
+          "day_count": 183,
+          "days_at_or_above_p99": 0,
+          "consecutive_exceedance_runs": 0,
+          "winter_peak_m3s": 87.31,
+          "boundary_clipping_possible": false
+        },
+        {
+          "winter_start_year": 2024,
+          "winter_end_year": 2025,
+          "start_date": "2024-10-01",
+          "end_date": "2025-03-31",
+          "day_count": 182,
+          "days_at_or_above_p99": 2,
+          "consecutive_exceedance_runs": 1,
+          "winter_peak_m3s": 133.28,
+          "boundary_clipping_possible": false
+        }
+      ],
+      "source": {
+        "provider": "Open-Meteo Flood API",
+        "model": "documented default GloFAS v4 seamless, not explicitly pinned or attested",
+        "cell_selection": "nearest",
+        "timezone": "GMT",
+        "request_url": "https://flood-api.open-meteo.com/v1/flood?latitude=53.94320&longitude=-8.09580&daily=river_discharge&timezone=GMT&cell_selection=nearest&start_date=2016-01-01&end_date=2025-12-31",
+        "retrieved_utc": "2026-11-26T20:01:29.1832304Z",
+        "raw_response_path": "data/raw/20261126T200053227Z/carrick-on-shannon_history.json",
+        "sha256": "B85AAF1380600AD32103D9F2E6CDB41408F67015C6753EE382129AF454C67831"
+      },
+      "limitations": [
+        "Academic demonstration only; not for operational flood response.",
+        "River identity and API grid correspondence are unverified.",
+        "Percentiles are provisional model-based statistics, not validated flood thresholds.",
+        "High-flow events do not establish flood damage, defences or an economic case."
+      ]
+    }
+  ],
+  "most_events": [
+    "Ennis"
+  ],
+  "strategic_limitation": "Event counts do not establish flood damage, event duration, existing defences or an economic case."
+}

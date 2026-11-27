@@ -1,0 +1,26 @@
+# River Watch
+
+River Watch is an academic flood-response simulation for eight Irish towns. The river identities are unverified, the thresholds are provisional and the application must not be used for real flood decisions. The Duty Officer makes decisions; the application does not dispatch crews or record authorisations.
+
+## Run locally
+
+From the full development workspace, run `node .\serve-local.cjs` and open `http://127.0.0.1:4173/`. The deployment-only repository contains the static website files and can be served by any local HTTP server or GitHub Pages. Open **AI settings** to select a provider, enter its model identifier and enter its own API key. Gemini is the default. The key and conversation are kept in page memory only, and are cleared on refresh or close; **Forget key** clears both. The previous River Watch localStorage key is removed on page load. Direct browser requests are not fully secure: scripts on the page and people with browser access can see a key. OpenAI [advises against using API keys in client-side applications](https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety).
+
+Gemini, OpenAI and OpenRouter request formats are implemented. Provider-specific key access, model availability, browser CORS, quota, costs and live connections have not been verified by the local fixture tests. No automatic provider fallback occurs. Token use is displayed when reported; the paid equivalent shown for Gemini 2.5 Flash-Lite is illustrative, not actual billing. For other models consult the provider's current pricing. Do not enable billing without approval.
+
+## How it works
+
+The saved historical summary loads once when the page opens and is reused during the session. The dashboard also fetches current Met Éireann warnings, the resource Sheet and three-day Open-Meteo forecasts on opening, without using AI. Each question refreshes those live sources again; the dashboard and answer use the same snapshot. `decision-engine.js` calculates response levels and crew feasibility; the model receives compact calculated evidence and explains it. Previous conversation is context, not authoritative current data. Detailed evidence includes the full historical summary, crew assignments, source retrieval times and live calculation details. Weather/source failure is not treated as no warning or Normal. Hypothetical changes use the same fresh snapshot but do not change the live dashboard or Sheet.
+
+Assistant responses use a restricted Markdown renderer that creates DOM elements with text content; model-generated HTML is not executed. The model is instructed to use plain language, and a limited guard blocks some recognisable internal fields; neither prompt instructions nor the guard can guarantee model behaviour.
+
+## Data and method
+
+- [Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) provides modelled daily river discharge. The application uses the provisional coordinates and `daily=river_discharge`, `cell_selection=nearest` and `timezone=GMT` for forecasts and the stored 2016–2025 histories. The model parameter was omitted; the documented default is GloFAS v4 seamless but the API response does not independently attest the model version. Requested and returned grid coordinates are distinct; a matching grid does not verify a river.
+- [Met Éireann national warnings](https://www.met.ie/Open_Data/json/warning_IRELAND.json) are filtered for relevant counties and the plan's rain-warning window. Met Éireann open data is attributed under [CC BY 4.0](https://www.met.ie/about-us/specialised-services/open-data); this application filters and interprets it.
+- The [team resource Sheet](https://docs.google.com/spreadsheets/d/1i-KDlOamYxKWESgWnIP7LexjEbBv8Vj6h4a6Y2vRjnM/edit) supplies resources, restrictions and rehearsal overrides. The application reads it for each question; it does not change the Sheet.
+- The stored summary contains 3,653 daily modelled observations per town from 2016–2025. P95 and P99 use type 7 linear interpolation. Winter events are consecutive days at or above P99, counted separately for each October–March winter from 2016/17 to 2024/25. First and last four winters exclude the middle winter from the trend comparison.
+
+All eight river identities remain unverified. OPW gauge comparisons and GloFAS auxiliary-grid analysis did not resolve a suspected grid offset; the historical modelled event counts do not establish actual flooding, damage or an economic case. See [FINAL_VALIDATION.md](FINAL_VALIDATION.md) and [DATA_SOURCES.md](DATA_SOURCES.md) for evidence and limitations. No result should be treated as a validated flood threshold or used for actual operations.
+
+In the full development workspace, run offline checks with `node test-historical-summary.cjs`, `node test-decision-engine.cjs`, `node test-app.cjs`, `node test-integration.cjs` and `node test-render-history.cjs`. The deployment-only repository omits these scripts and the raw histories, so these checks must be run in the full workspace. They use existing data and mocks; they do not prove live model access, browser layout, published-origin CORS or assessment-test outcomes. The student must complete their own expected answers and Task 5 independently.

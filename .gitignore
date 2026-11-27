@@ -1,0 +1,10 @@
+*
+!.gitignore
+!index.html
+!style.css
+!app.js
+!decision-engine.js
+!historical_summary.json
+!README.md
+!DATA_SOURCES.md
+!FINAL_VALIDATION.md
